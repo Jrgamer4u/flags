@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="36" height="24">
+    <rect width="36" height="24"/>
+    <rect width="36" height="16" fill="white"/>
+    <rect width="36" height="8" fill="#0A572B"/>
+    <polygon id="a"
+             points="9,9 10.76335575687742,14.427050983124841 6.146830451114539,11.072949016875159 11.853169548885461,11.072949016875157 7.236644243122581,14.427050983124843"
+             fill="#C12026"/>
+    <use href="#a" x="9"/>
+    <use href="#a" x="18"/>
+</svg>
