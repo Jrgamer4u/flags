@@ -2,6 +2,10 @@
 
 Only flags with definitions are shown. Work In Progress.
 
+Alpha 2 Completion bar:
+
+<img src="./Alpha-2_Percentage.svg" width="90%" alt="Alpha-2 Percentage Bar">
+
 Helpful resource to make stars in SVG: [SVG star tool](https://cardioid3.github.io/apps/star/)
 
 Calculator for
